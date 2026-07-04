@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local data and generated artifacts
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+models/*
+!models/.gitkeep
+outputs/
+logs/
+wandb/
+
+# Large / serialized files
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.csv
+*.parquet
+
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/
